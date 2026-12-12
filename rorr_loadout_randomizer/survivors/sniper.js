@@ -1,6 +1,6 @@
 export const sniper = {
     name: "Sniper",
-    color: "#4E506F",
+    color: "#AFABDE",
     img_dir: "rorr_loadout_randomizer/images/survivors/sniper/",
     portrait: "Sniper.webp",
     skills: [
